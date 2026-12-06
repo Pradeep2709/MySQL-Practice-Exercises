@@ -1,2 +1,6 @@
-# MySQL-Practice-Exercises
-A structured collection of MySQL practice exercises and .sql solutions organized topic-wise—covering DDL, constraints, DML, filtering, REGEXP, date functions, aggregations, joins, CTEs, and window functions.
+# MySQL Practice Exercises & Solutions
+
+A structured, topic-wise collection of MySQL practice questions (PDF) and executable `.sql` solutions. Each folder pairs the original exercise sheet with commented SQL queries for easy reference and self-verification.
+
+**SQL Dialect:** MySQL  
+**Tools Used:** MySQL Workbench / CLI, Git & GitHub
